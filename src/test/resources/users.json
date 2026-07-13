@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "role": "standard",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "firstName": "John",
+      "lastName": "Doe",
+      "active": true
+    },
+    {
+      "id": "user_002",
+      "role": "locked",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "firstName": "Locked",
+      "lastName": "User",
+      "active": false
+    },
+    {
+      "id": "user_003",
+      "role": "problem",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "firstName": "Problem",
+      "lastName": "User",
+      "active": false
+    },
+    {
+      "id": "user_004",
+      "role": "performance_glitch",
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "firstName": "Perf",
+      "lastName": "User",
+      "active": true
+    },
+    {
+      "id": "user_005",
+      "role": "error",
+      "username": "error_user",
+      "password": "secret_sauce",
+      "firstName": "Error",
+      "lastName": "User",
+      "active": false
+    },
+    {
+      "id": "user_006",
+      "role": "visual",
+      "username": "visual_user",
+      "password": "secret_sauce",
+      "firstName": "Visual",
+      "lastName": "User",
+      "active": false
+    }
+  ]
+}

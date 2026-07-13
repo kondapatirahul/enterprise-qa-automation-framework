@@ -1,0 +1,85 @@
+# ============================================================
+# Enterprise QA Automation Framework - .gitignore
+# ============================================================
+
+# ===== Java =====
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# ===== Maven =====
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== IDE - IntelliJ IDEA =====
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.idea_modules/
+
+# ===== IDE - Eclipse =====
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# ===== IDE - VS Code =====
+.vscode/
+*.code-workspace
+
+# ===== Test Artifacts =====
+screenshots/
+reports/
+logs/
+allure-results/
+allure-report/
+
+# ===== Sensitive Data =====
+.env
+.env.*
+*.credentials
+secrets.properties
+credentials.properties
+
+# ===== OS =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== WebDriver Binaries =====
+drivers/
+*.exe
+*.dmg
+
+# ===== Allure =====
+allure-results/
+allure-report/
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Test Data (keep structure, ignore generated) =====
+# Uncomment if test data files contain sensitive info
+# src/test/resources/users.json
+# src/test/resources/testdata.xlsx
